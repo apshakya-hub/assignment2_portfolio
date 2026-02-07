@@ -1,0 +1,53 @@
+/* ===== Basic Reset ===== */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Arial, sans-serif; background: #f5f7fb; color: #222; }
+
+/* ===== Layout ===== */
+.container { width: min(1000px, 92%); margin: 0 auto; }
+
+/* ===== Header / Nav ===== */
+header { background: #ffffff; border-bottom: 1px solid #e6e6e6; }
+.topbar { padding: 18px 0; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.brand { font-size: 22px; font-weight: 700; }
+
+nav { background: #1e66ff; }
+nav ul { list-style: none; display: flex; flex-wrap: wrap; gap: 10px; padding: 12px 0; }
+nav a { color: white; text-decoration: none; padding: 8px 12px; border-radius: 6px; font-weight: 600; }
+nav a:hover { background: rgba(255,255,255,0.18); }
+
+/* ===== Main ===== */
+main { padding: 28px 0 40px; }
+.hero { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 18px; align-items: center; }
+.card { background: white; border: 1px solid #e8e8e8; border-radius: 10px; padding: 18px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); }
+.hero img { width: 100%; border-radius: 10px; border: 1px solid #eee; }
+
+h1 { font-size: 34px; margin-bottom: 10px; }
+p { line-height: 1.6; }
+
+.section { margin-top: 18px; }
+.section h2 { margin-bottom: 8px; font-size: 22px; }
+
+/* ===== Lists / Buttons ===== */
+.list { margin-top: 10px; padding-left: 18px; }
+.list li { margin-bottom: 8px; }
+
+.btn {
+  display: inline-block;
+  margin-top: 10px;
+  background: #1e66ff;
+  color: white;
+  text-decoration: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-weight: 700;
+}
+.btn:hover { filter: brightness(0.95); }
+
+/* ===== Footer ===== */
+footer { background: #ffffff; border-top: 1px solid #e6e6e6; padding: 14px 0; }
+.footer-text { font-size: 14px; color: #555; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+
+/* ===== Responsive ===== */
+@media (max-width: 800px) {
+  .hero { grid-template-columns: 1fr; }
+}
